@@ -1,0 +1,2 @@
+# kamusmini
+kamumini HashMap
